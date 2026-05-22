@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ZGDX_Chessman | Pro Portal</title>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <header>
+            <h1><span class="highlight">CHESSMAN</span></h1>
+            <p class="subtitle">Estrategia. Velocidad. Código.</p>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-btn active" onclick="openTab(event, 'inicio')">INICIO</button>
+            <button class="tab-btn" onclick="openTab(event, 'proyectos')">PROYECTOS</button>
+            <button class="tab-btn" onclick="openTab(event, 'contacto')">REDES</button>
+        </nav>
+
+        <div id="inicio" class="tab-content active">
+            <div class="card">
+                <img src="img/IMG_20260521_093242_756.jpg" alt="Chessman" class="profile-img">
+                <h2>Chessman</h2>
+                <p>Programador Junior | Enfocado en el rendimiento y la disciplina.</p>
+                <div class="status-bar">STATUS: DISPONIBLE PARA NUEVOS RETOS</div>
+            </div>
+        </div>
+
+        <div id="proyectos" class="tab-content">
+            <div class="card">
+                <h2>Restaurante Pro</h2>
+                <p>Sistema de gestión y menú dinámico.</p>
+                <a href="rest/index.html" class="btn-main">ACCEDER AL PROYECTO</a>
+            </div>
+        </div>
+
+        <div id="contacto" class="tab-content">
+            <div class="card">
+                <h2>Conexiones</h2>
+                <div class="social-links">
+                    <a href="https://www.tiktok.com/@im_winwin2?lang=es-419" class="btn-social">TIKTOK</a>
+                    <a href="https://www.instagram.com/imn0t4l3x/" class="btn-social">INSTAGRAM</a>
+                    <a href="#" class="btn-social">GITHUB</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

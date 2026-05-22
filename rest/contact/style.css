@@ -1,0 +1,74 @@
+/* --- ESTILO "CARTA DE RESTAURANTE" --- */
+#contacto {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #fffaf0; /* Fondo color papel/crema */
+    border: 8px double #5d4037; /* Marco doble estilo restaurante clásico */
+    border-radius: 2px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+h2 {
+    font-family: 'Georgia', serif;
+    font-size: 2rem;
+    color: #5d4037;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.contacto-opciones {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contacto-opciones a {
+    color: #8b4513;
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px solid #8b4513;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* El Formulario estilo carta */
+.formulario-carta {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.grupo-input { margin-bottom: 15px; }
+
+label {
+    display: block;
+    font-family: 'Georgia', serif;
+    margin-bottom: 5px;
+    color: #5d4037;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d2b48c;
+    background-color: #fffdf5;
+    font-family: 'Arial', sans-serif;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #5d4037;
+    color: white;
+    border: none;
+    font-family: 'Georgia', serif;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover { background-color: #8b4513; }
