@@ -8,6 +8,14 @@
 </head>
 <body>
 
+    <!-- Fondo Lámpara de Lava -->
+    <div class="lava-bg">
+        <div class="bubble bubble-1"></div>
+        <div class="bubble bubble-2"></div>
+        <div class="bubble bubble-3"></div>
+        <div class="bubble bubble-4"></div>
+    </div>
+
     <div class="main-wrapper">
         <header>
             <h1><span class="highlight">CHESSMAN</span></h1>
@@ -20,35 +28,42 @@
             <button class="tab-btn" onclick="openTab(event, 'contacto')">REDES</button>
         </nav>
 
-        <div id="inicio" class="tab-content active">
-            <div class="card">
-                <img src="img/IMG_20260521_093242_756.jpg" alt="Chessman" class="profile-img">
-                <h2>Chessman</h2>
-                <p>Programador Junior | Enfocado en el rendimiento y la disciplina.</p>
-                <div class="status-bar">STATUS: DISPONIBLE PARA NUEVOS RETOS</div>
-            </div>
-        </div>
-
-        <div id="proyectos" class="tab-content">
-            <div class="card">
-                <h2>Restaurante Pro</h2>
-                <p>Sistema de gestión y menú dinámico.</p>
-                <a href="rest/index.html" class="btn-main">ACCEDER AL PROYECTO</a>
-            </div>
-        </div>
+      <div id="inicio" class="tab-content active">
+    <div class="card">
+        <img src="img/IMG_20260521_093242_756.jpg" alt="Chessman" class="profile-img">
+        <h2>Chessman</h2>
+        <p>Programador Junior | Enfocado en el rendimiento y la disciplina.</p>
+    </div>
+</div>
+<div id="proyectos" class="tab-content">
+    <div class="card">
+        <h2>Restaurante Pro</h2>
+        <p>Sistema de gestión y menú dinámico.</p>
+        <a href="rest/index.html" class="btn-main">ACCEDER AL PROYECTO</a>
+    </div>
+</div>
 
         <div id="contacto" class="tab-content">
             <div class="card">
                 <h2>Conexiones</h2>
                 <div class="social-links">
-                    <a href="https://www.tiktok.com/@im_winwin2?lang=es-419" class="btn-social">TIKTOK</a>
-                    <a href="https://www.instagram.com/imn0t4l3x/" class="btn-social">INSTAGRAM</a>
-                    <a href="#" class="btn-social">GITHUB</a>
+                    <a href="#" class="btn-social">TIKTOK</a>
+                    <a href="#" class="btn-social">INSTAGRAM</a>
                 </div>
             </div>
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script>
+    function openTab(evt, tabName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tab-content");
+        for (i = 0; i < tabcontent.length; i++) { tabcontent[i].style.display = "none"; }
+        tablinks = document.getElementsByClassName("tab-btn");
+        for (i = 0; i < tablinks.length; i++) { tablinks[i].className = tablinks[i].className.replace(" active", ""); }
+        document.getElementById(tabName).style.display = "block";
+        evt.currentTarget.className += " active";
+    }
+    </script>
 </body>
 </html>
